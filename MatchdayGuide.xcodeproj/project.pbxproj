@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		24C2CF117A69466B8C9DF447 /* BlackResources.bundle in Resources */ = {isa = PBXBuildFile; fileRef = A4A6195F98F7469CB228F6DC /* BlackResources.bundle */; };
 		1A6CA0B0FD2A45EA8807C035 /* Archive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E6D1203EBC647EF84855333 /* Archive.swift */; };
 		289808F31E084A11B6505F5E /* Launch4a539c.swift in Sources */ = {isa = PBXBuildFile; fileRef = 198515C79EA34BC8A7194C31 /* Launch4a539c.swift */; };
 		417D8F52CFB84EFB5EE90D68 /* WebsiteGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C4BAD1A78EBD240D2289DB0 /* WebsiteGate.swift */; };
@@ -65,6 +66,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		A4A6195F98F7469CB228F6DC /* BlackResources.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = BlackResources.bundle; sourceTree = "<group>"; };
 		02C41B78234544848A9572A0 /* TrailTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailTests.swift; sourceTree = "<group>"; };
 		0DDF0B5BF40C398B7ACE2BB3 /* SessionVault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionVault.swift; sourceTree = "<group>"; };
 		198515C79EA34BC8A7194C31 /* Launch4a539c.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Launch4a539c.swift; sourceTree = "<group>"; };
@@ -123,6 +125,7 @@
 				B53177C8B45C43B5A0F49E89 /* Localizable.xcstrings */,
 				690669DF90FB44CC93C9196B /* InfoPlist.xcstrings */,
 				475F31B2249E463D96835749 /* PrivacyInfo.xcprivacy */,
+				A4A6195F98F7469CB228F6DC /* BlackResources.bundle */,
 				A792F745B79D496D881B56B9 /* TerraceAssets.xcassets */,
 				2E40D976937E42DA9784EC40 /* AppInfo.plist */,
 				85DC557E126D43BF9FE62E57 /* WidgetInfo.plist */,
@@ -319,6 +322,7 @@
 				81563BA88C9743FE9D0E575F /* Localizable.xcstrings in Resources */,
 				7A39E7F140E144FFAEBFF245 /* InfoPlist.xcstrings in Resources */,
 				C902CE0720844F28A5E87D8B /* PrivacyInfo.xcprivacy in Resources */,
+				24C2CF117A69466B8C9DF447 /* BlackResources.bundle in Resources */,
 				D950E58A822949AF8045D88F /* TerraceAssets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -403,7 +407,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = "";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10428;
+				CURRENT_PROJECT_VERSION = 10429;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -413,7 +417,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.5;
+				MARKETING_VERSION = 1.6;
 				PRODUCT_BUNDLE_IDENTIFIER = org.terracemap.d72b6e.journey;
 				PRODUCT_NAME = TerraceJourney;
 				SDKROOT = iphoneos;
@@ -450,7 +454,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Resources/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10428;
+				CURRENT_PROJECT_VERSION = 10429;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -463,7 +467,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.5;
+				MARKETING_VERSION = 1.6;
 				PRODUCT_BUNDLE_IDENTIFIER = org.terracemap.d72b6e;
 				PRODUCT_NAME = TerraceAtlas;
 				SDKROOT = iphoneos;
@@ -487,7 +491,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = "";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10428;
+				CURRENT_PROJECT_VERSION = 10429;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -497,7 +501,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.5;
+				MARKETING_VERSION = 1.6;
 				PRODUCT_BUNDLE_IDENTIFIER = org.terracemap.d72b6e.journey;
 				PRODUCT_NAME = TerraceJourney;
 				SDKROOT = iphoneos;
@@ -523,7 +527,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Resources/Widget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10428;
+				CURRENT_PROJECT_VERSION = 10429;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -535,7 +539,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.5;
+				MARKETING_VERSION = 1.6;
 				PRODUCT_BUNDLE_IDENTIFIER = org.terracemap.d72b6e.glance;
 				PRODUCT_NAME = TerraceGlance;
 				SDKROOT = iphoneos;
@@ -561,7 +565,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Resources/Widget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10428;
+				CURRENT_PROJECT_VERSION = 10429;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -573,7 +577,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.5;
+				MARKETING_VERSION = 1.6;
 				PRODUCT_BUNDLE_IDENTIFIER = org.terracemap.d72b6e.glance;
 				PRODUCT_NAME = TerraceGlance;
 				SDKROOT = iphoneos;
@@ -599,7 +603,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Resources/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 10428;
+				CURRENT_PROJECT_VERSION = 10429;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -612,7 +616,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.5;
+				MARKETING_VERSION = 1.6;
 				PRODUCT_BUNDLE_IDENTIFIER = org.terracemap.d72b6e;
 				PRODUCT_NAME = TerraceAtlas;
 				SDKROOT = iphoneos;
